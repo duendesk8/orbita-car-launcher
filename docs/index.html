@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Órbita · launcher para carro</title>
+<meta name="description" content="Órbita convierte una tablet Android en la pantalla de tu carro: mapa 3D, música con letras, OBD II, mantenimiento y asistente por voz en español.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Órbita. Layout: one reading column; a dark "dashboard" band on top with the drive-view capture, then numbered install steps. */
+:root {
+  --bg: #f1f2f5; --panel: #ffffff; --ink: #14161b; --muted: #5d6472; --line: #d7dbe2; --accent: #3e6ae1; --red: #e82127; --band: #0d0f13; --bandink: #eef0f4;
+  --display: "Barlow Semi Condensed", "Arial Narrow", system-ui, sans-serif; --body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #0b0c0f; --panel: #16181d; --ink: #eef0f4; --muted: #9aa1ae; --line: #2a2e36; --accent: #6b8ff0; color-scheme: dark; } }
+:root[data-theme="dark"] { --bg: #0b0c0f; --panel: #16181d; --ink: #eef0f4; --muted: #9aa1ae; --line: #2a2e36; --accent: #6b8ff0; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--body); }
+.in { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band { background: var(--band); color: var(--bandink); padding-block: 36px 28px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { width: 56px; height: 56px; border-radius: 14px; }
+h1 { font: 700 clamp(34px, 6vw, 52px)/1 var(--display); margin: 0; }
+.band p { color: #b9bfcb; max-width: 60ch; margin: 14px 0 20px; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } @media (max-width: 640px) { .shots { grid-template-columns: 1fr; } }
+.shot { width: 100%; max-width: 100%; border-radius: 12px; display: block; border: 1px solid #262a33; }
+.cta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+.cta a { font-weight: 600; text-decoration: none; padding: 10px 16px; border-radius: 8px; border: 1px solid #3a3f4a; color: var(--bandink); }
+.cta a.main { background: var(--accent); border-color: var(--accent); color: #fff; }
+main { padding-block: 28px 48px; display: grid; gap: 22px; }
+h2 { font: 700 26px/1.15 var(--display); margin: 0 0 6px; text-wrap: balance; }
+section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; min-width: 0; }
+section h2 span { color: var(--accent); font-size: 18px; margin-right: 8px; }
+ol, ul { margin: 6px 0 0; padding-left: 22px; display: grid; gap: 6px; }
+.note { color: var(--muted); font-size: 15px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 640px) { .two { grid-template-columns: 1fr; } }
+.tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
+.tag.ok { background: #1f9d5522; color: #1f9d55; } .tag.sim { background: #e0820022; color: #c27000; }
+a { color: var(--accent); }
+footer { color: var(--muted); font-size: 14px; padding-block: 0 40px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="band"><div class="in">
+  <div class="brand"><img src="icon.png" alt=""><h1>Órbita</h1></div>
+  <p>Convierte una tablet Android en la pantalla de tu carro: mapa 3D que gira contigo, música con letras, datos del motor por OBD II, tanqueos y mantenimiento, y un asistente que entiende español. Gratis, sin publicidad. Hecho en Rionegro, Antioquia.</p>
+  <div class="shots"><img class="shot" src="captura-conduccion.png" alt="Pantalla de conducción de Órbita"><img class="shot" src="captura-musica.png" alt="Pantalla de música de Órbita"></div>
+  <div class="cta"><a class="main" href="https://github.com/duendesk8/orbita-car-launcher/releases/latest/download/Orbita.apk">Descargar el APK</a><a href="generador/">Poner mi carro en 3D</a><a href="https://github.com/duendesk8/orbita-car-launcher">Ver en GitHub</a></div>
+</div></div>
+<main class="in">
+  <section>
+    <h2><span>1</span>Instalar</h2>
+    <ol>
+      <li>Descarga <a href="https://github.com/duendesk8/orbita-car-launcher/releases/latest/download/Orbita.apk"><strong>Orbita.apk</strong></a> en la tablet (o pásalo con una USB).</li>
+      <li>Ábrelo y toca <strong>Instalar</strong>. Si Android lo pide, permite <em>Instalar apps desconocidas</em>.</li>
+      <li>Toca el botón de inicio y elige <strong>Órbita → Siempre</strong>.</li>
+    </ol>
+  </section>
+  <section>
+    <h2><span>2</span>Configura tus datos</h2>
+    <p>La primera vez se abre Ajustes. Escribe tu nombre (para el saludo), tu placa (pico y placa), el kilometraje del tablero y el del último cambio de aceite. Permite la ubicación.</p>
+    <p class="note">En <strong>Ajustes › Diagnóstico completo</strong> los puntos rojos tienen un botón que te lleva directo al permiso que falta.</p>
+  </section>
+  <section>
+    <h2><span>3</span>Navegar</h2>
+    <ul>
+      <li>Toca la lupa y escribe una dirección como <em>Calle 43 # 52-10</em> o un lugar, o di «llévame a…».</li>
+      <li>Casa y Trabajo: la primera vez te pide la dirección.</li>
+      <li>Al navegar, el mapa se inclina en 3D y gira con el carro; parqueado queda plano.</li>
+      <li>Descarga tu zona (Ajustes) y las rutas funcionan también sin internet.</li>
+    </ul>
+  </section>
+  <section>
+    <h2><span>4</span>Voz en español latino</h2>
+    <p>Si suena con acento de España, instala <a href="https://f-droid.org/packages/org.woheller69.ttsengine/">SherpaTTS</a> con una voz <strong>es_MX</strong> (o usa Servicios de voz de Google con «Español (Estados Unidos)») y elígela en Ajustes de Android › Texto a voz.</p>
+  </section>
+  <section>
+    <h2><span>5</span>Tu carro en 3D</h2>
+    <ol>
+      <li>Busca tu carro en <a href="https://sketchfab.com/search?features=downloadable&type=models&q=car">Sketchfab</a> (filtro <em>Downloadable</em>) y bájalo en glTF (.zip) o GLB.</li>
+      <li>Ábrelo en el <a href="generador/">generador</a>, elige el color y descarga <code>orbita-carro.zip</code>.</li>
+      <li>En la tablet: <strong>Ajustes › Importar paquete del carro (.zip)</strong>.</li>
+    </ol>
+    <p class="note">Todo se hace en tu navegador: el modelo no se sube a ningún servidor. Respeta la licencia del modelo y nombra a su autor.</p>
+  </section>
+  <section>
+    <h2><span>6</span>Asistente con IA (opcional)</h2>
+    <p>Saca una clave gratis en <a href="https://aistudio.google.com/apikey">aistudio.google.com</a> y pégala en <strong>Ajustes › Asistente de voz › Clave de API</strong>. Deja presionado el micrófono y pregunta, por ejemplo, «¿cuánto gasté en gasolina este mes?». Sin clave, los comandos del carro funcionan igual y sin internet.</p>
+  </section>
+  <section>
+    <h2>Qué es real y qué es estimado</h2>
+    <div class="two">
+      <div><span class="tag ok">Real</span><ul><li>GPS, navegación, voz y fotomultas</li><li>Pico y placa por ciudad</li><li>Datos del motor con adaptador OBD II</li><li>Tanqueos, km/gal y vencimientos</li></ul></div>
+      <div><span class="tag sim">Estimado</span><ul><li>Marcha P-R-N-D (por velocidad y RPM)</li><li>Consumo sin adaptador OBD</li><li>El carro de la pantalla es un dibujo (o tu modelo 3D)</li><li>No es piloto automático</li></ul></div>
+    </div>
+  </section>
+</main>
+<footer class="in">
+  <strong>Órbita</strong> es un proyecto personal de Juan Carlos Mesa (<a href="https://github.com/duendesk8">@duendesk8</a>). Mapas © <a href="https://openfreemap.org">OpenFreeMap</a> y colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.
+</footer>
+</body>
+</html>
