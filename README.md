@@ -1,35 +1,62 @@
-<p align="center"><a href="https://duendesk8.github.io/orbita-car-launcher/"><img src="docs/icon.png" width="120" alt="Órbita"></a></p>
+<p align="center"><img src="docs/presentacion/00-portada.png" alt="Órbita, la pantalla inteligente de tu carro"></p>
+
+<p align="center">
+  <a href="https://github.com/duendesk8/orbita-car-launcher/releases/latest"><b>⬇ Descargar Órbita</b></a> &nbsp;·&nbsp;
+  <a href="https://duendesk8.github.io/orbita-car-launcher/">Página web</a> &nbsp;·&nbsp;
+  <a href="https://duendesk8.github.io/orbita-car-launcher/generador/">Pon tu carro en 3D</a> &nbsp;·&nbsp;
+  <a href="#tutorial">Tutorial</a>
+</p>
 
 # Órbita
 
-**[⬇ Descargar Orbita.apk](https://github.com/duendesk8/orbita-car-launcher/releases/latest/download/Orbita.apk)** · [Todas las versiones](https://github.com/duendesk8/orbita-car-launcher/releases) · [Página web](https://duendesk8.github.io/orbita-car-launcher/) · [Poner mi carro en 3D](https://duendesk8.github.io/orbita-car-launcher/generador/)
+Órbita convierte una tablet Android en la pantalla de tu carro. Trae un mapa 3D que gira contigo, música con letras y los datos del motor por OBD II. También lleva tus tanqueos y el mantenimiento, y tiene un asistente que entiende español. Es gratis y sin publicidad. Está hecho en Rionegro, Antioquia, para una Lenovo Tab M9 en un Ford Fiesta, y sirve en cualquier tablet Android en horizontal.
 
-Órbita convierte una tablet Android en la pantalla de tu carro. Trae un mapa 3D que gira contigo y música con letras. Muestra los datos del motor por OBD II y lleva tus tanqueos y el mantenimiento. Además tiene un asistente que entiende español. Es gratis y no tiene publicidad. Está hecho en Rionegro, Antioquia, para una Lenovo Tab M9 en un Ford Fiesta, y sirve en cualquier tablet Android en horizontal.
+| | |
+|---|---|
+| 🗺️ **Navegación 3D** con voz en español y rutas sin internet | 🎵 **Música** con ArchiveTune, letras y barras |
+| 🔧 **OBD II** Bluetooth: motor en vivo y fallas en español | ⛽ **Tanqueos**: km por galón real y gasto del mes |
+| 🎙️ **Asistente** por voz, y con IA si pones tu clave gratis | 🛣️ **Pico y placa** según tu placa y ciudad |
+| 🧩 **Diseño a tu gusto**: secciones, widgets y perfiles | ⬆️ **Se actualiza solo** desde este repositorio |
 
-<p align="center">
-  <img src="docs/captura-conduccion.png" width="49%" alt="Pantalla de conducción">
-  <img src="docs/captura-inicio.png" width="49%" alt="Pantalla de inicio">
-</p>
-<p align="center">
-  <img src="docs/captura-musica.png" width="49%" alt="Pantalla de música con barras">
-</p>
+## Conócelo
 
-## Qué hace
+### Pantalla de conducción
+<p align="center"><img src="docs/presentacion/01-conduccion.png" alt="Pantalla de conducción"></p>
 
-**Funciona de verdad**
-- **Conducción:** velocidad por GPS, revoluciones, consumo, límite de velocidad y avisos de fotomultas y radares.
-- **Navegación:** búsqueda de direcciones tipo *Calle 43 # 52-10*, voz en español, paradas y rutas sin internet en tu zona. El mapa va en 3D y gira con el carro al navegar.
-- **Pico y placa:** según tu placa y la ciudad donde estés, por GPS.
-- **Música:** carátula, letras sincronizadas y barras que se mueven con la canción. Funciona con ArchiveTune (suena la versión original que buscas), tu propia música o radio por internet.
-- **OBD II por Bluetooth (ELM327):** temperatura, batería, combustible y códigos de falla explicados en español.
-- **Mi carro:** tanqueos con rendimiento real en km por galón y gasto del mes. Avisa del cambio de aceite, el SOAT, la tecnomecánica y otros vencimientos.
-- **Asistente por voz:** «pon [canción]», «llévame a casa», «sube el volumen», sin internet. Con una clave gratis de IA también conversa y responde con tus datos.
-- **Extras:** mensajes del celular leídos en voz alta, luces LED Bluetooth (ELK-BLEDOM), diagnóstico de la tablet, copia de seguridad semanal y actualizaciones automáticas desde este repositorio.
+### Navegación
+<p align="center"><img src="docs/presentacion/02-navegacion.png" alt="Navegación"></p>
 
-**Estimado (no es un sensor)**
-- La marcha P-R-N-D se calcula con la velocidad y las RPM.
-- Sin adaptador OBD, el consumo es aproximado.
-- El carro de la pantalla es un dibujo, o tu propio modelo 3D (ver paso 6). No es piloto automático.
+### Menú de burbujas
+<p align="center"><img src="docs/presentacion/03-menu.png" alt="Menú de burbujas"></p>
+
+### Pantalla de inicio
+<p align="center"><img src="docs/presentacion/04-inicio.png" alt="Pantalla de inicio"></p>
+
+### Música
+<p align="center"><img src="docs/presentacion/05-musica.png" alt="Música"></p>
+
+### Asistente
+<p align="center"><img src="docs/presentacion/06-asistente.png" alt="Asistente"></p>
+
+### Mi carro · OBD II
+<p align="center"><img src="docs/presentacion/07-obd.png" alt="Mi carro · OBD II"></p>
+
+### Estadísticas
+<p align="center"><img src="docs/presentacion/08-estadisticas.png" alt="Estadísticas"></p>
+
+### Tanqueos
+<p align="center"><img src="docs/presentacion/09-tanqueos.png" alt="Tanqueos"></p>
+
+### Diseño de las pantallas
+<p align="center"><img src="docs/presentacion/10-diseno.png" alt="Diseño de las pantallas"></p>
+
+### Diagnóstico
+<p align="center"><img src="docs/presentacion/11-diagnostico.png" alt="Diagnóstico"></p>
+
+## Todo lo que puedes configurar
+<p align="center"><img src="docs/presentacion/12-ajustes.png" alt="Ajustes de Órbita"></p>
+
+> Las capturas son del launcher real. El mapa de algunas imágenes es ilustrativo; en la tablet se ve el mapa real de tu ciudad.
 
 ## Tutorial
 
