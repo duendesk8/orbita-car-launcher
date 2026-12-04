@@ -4,7 +4,8 @@
   <a href="https://github.com/duendesk8/orbita-car-launcher/releases/latest"><b>⬇ Descargar Órbita</b></a> &nbsp;·&nbsp;
   <a href="https://duendesk8.github.io/orbita-car-launcher/">Página web</a> &nbsp;·&nbsp;
   <a href="https://duendesk8.github.io/orbita-car-launcher/generador/">Pon tu carro en 3D</a> &nbsp;·&nbsp;
-  <a href="#tutorial">Tutorial</a>
+  <a href="#tutorial">Tutorial</a> &nbsp;·&nbsp;
+  <a href="#créditos-">Créditos</a>
 </p>
 
 # Órbita
@@ -143,10 +144,41 @@ Vienen activadas de fábrica: cada 12 horas, con Wi-Fi, Órbita revisa este repo
 1. En Órbita ve a **Ajustes › Diagnóstico completo › Compartir**.
 2. Abre un **[Issue](https://github.com/duendesk8/orbita-car-launcher/issues/new)** y pega el reporte. Cuenta qué tablet usas y qué pasó; una captura de pantalla ayuda mucho.
 
-## Mapas y datos
-Mapas: [MapLibre](https://maplibre.org) y [OpenFreeMap](https://openfreemap.org), con datos © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright). Letras: [LRCLIB](https://lrclib.net). Los modelos 3D de Sketchfab pertenecen a sus autores; cada paquete incluye un `LEEME.txt` con los créditos del modelo.
+## Créditos 🙏
+<p align="center"><img src="docs/presentacion/15-creditos.png" alt="Créditos de Órbita"></p>
 
-Órbita es un proyecto personal de Juan Carlos Mesa ([@duendesk8](https://github.com/duendesk8)), gratuito y sin publicidad.
+Órbita existe gracias al trabajo abierto de estas personas y proyectos. Cada uno conserva sus derechos y su licencia.
+
+**Basado en**
+- **[T-Launcher](https://github.com/Hancock26/T-Launcher)** de **Jesus Torregroza** ([@Hancock26](https://github.com/Hancock26)). Es el launcher original del que nace Órbita, incluido el generador de carros 3D que hoy es el Taller 3D.
+- **[CleanLauncher](https://github.com/jhontandazo008/CleanLauncher)** de **Jhon Jairo** ([@jhontandazo008](https://github.com/jhontandazo008)), la base sobre la que se construyó T-Launcher.
+
+**Diseño**
+- *Tesla Dashboard UI Component Library* de **Nami** (Figma Community, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): la distribución de la pantalla.
+- **Car Nebula**: inspiración para la pantalla de conducción.
+- **[ArchiveTune](https://github.com/koiverse/ArchiveTune)** de **koiverse** (GPL-3.0): inspiración para la pantalla de música; Órbita se conecta con esa app, no incluye su código.
+- Tipografía **[Inter](https://rsms.me/inter/)** de Rasmus Andersson (SIL Open Font License 1.1).
+
+**Mapas y rutas**
+- **[MapLibre GL JS](https://maplibre.org)** (BSD-3), el motor del mapa.
+- Datos © colaboradores de **[OpenStreetMap](https://www.openstreetmap.org/copyright)** (ODbL): calles, lugares y radares.
+- Mapas vectoriales de **[OpenFreeMap](https://openfreemap.org)**.
+- Vista satelital: **Esri World Imagery** (Esri, Maxar, Earthstar Geographics y la comunidad de usuarios de SIG).
+- Relieve: **Terrain Tiles** de Mapzen en AWS Open Data.
+- Rutas: **[OSRM](https://project-osrm.org)** y el servidor de **FOSSGIS** (routing.openstreetmap.de).
+- Búsqueda de lugares: **Nominatim** (OSMF) y **Photon** (Komoot). Datos de las calles: **Overpass API**.
+
+**Datos y servicios**
+- Clima: **[Open-Meteo](https://open-meteo.com)** (CC BY 4.0).
+- Letras: **[LRCLIB](https://lrclib.net)**. Emisoras: **[Radio Browser](https://www.radio-browser.info)**.
+- Asistente: **Google Gemini** o **Anthropic Claude**, con la clave de cada usuario.
+
+**Taller 3D y voz**
+- **[three.js](https://threejs.org)** (MIT) y **[JSZip](https://stuk.github.io/jszip/)** (MIT).
+- Los modelos de **Sketchfab** pertenecen a sus autores; cada paquete guarda el autor y la licencia en `LEEME.txt`.
+- Voz latina recomendada: **[SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/)** de woheller69.
+
+Órbita es un proyecto personal de **Juan Carlos Mesa** ([@duendesk8](https://github.com/duendesk8)), gratuito y sin fines comerciales.
 
 ## Para desarrolladores
 

@@ -132,7 +132,7 @@ code { font: 400 12.5px var(--mono); background: rgba(255,255,255,.08); padding:
     </div>
   </div>
 
-  <p class="credit">Respeta la licencia de cada modelo: muchos son de uso personal y no comercial y exigen nombrar al autor (CC BY / CC BY-NC). El paquete incluye un <code>LEEME.txt</code> con los créditos. <a href="../">Órbita</a> · launcher para carro.</p>
+  <p class="credit">Respeta la licencia de cada modelo: muchos son de uso personal y no comercial y exigen nombrar al autor (CC BY / CC BY-NC). El paquete incluye un <code>LEEME.txt</code> con los créditos. <a href="../">Órbita</a> · launcher para carro. Basado en el generador de <a href="https://github.com/Hancock26/T-Launcher">T-Launcher</a> de Jesus Torregroza (a su vez basado en CleanLauncher de Jhon Jairo). Hecho con <a href="https://threejs.org">three.js</a> y <a href="https://stuk.github.io/jszip/">JSZip</a>.</p>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
@@ -362,7 +362,7 @@ $('make').addEventListener('click', async () => {
     const zip = new JSZip(), outs = [];
     for (const [n, c] of Object.entries(files)) { zip.file(n, await blobOf(c)); outs.push('<div class="out"><img alt="' + n + '" src="' + c.toDataURL() + '"><span>' + n + '</span></div>'); }
     zip.file('LEEME.txt', 'Paquete de carro para Órbita\n\nEn la tablet: Ajustes > Importar paquete del carro (.zip) > elige este .zip.\n\nCréditos del modelo 3D: ' + ($('credit').value || '(escribe aquí el autor y la licencia del modelo)') +
-      '\nCreado con el generador de Órbita.\n');
+      '\nCreado con el Taller 3D de Órbita, basado en el generador de T-Launcher de Jesus Torregroza (a su vez basado en CleanLauncher de Jhon Jairo).\n');
     $('outs').innerHTML = outs.join('');
     const blob = await zip.generateAsync({ type: 'blob' }), a = document.createElement('a');
     a.href = URL.createObjectURL(blob); a.download = 'orbita-carro.zip'; document.body.appendChild(a); a.click(); a.remove();
