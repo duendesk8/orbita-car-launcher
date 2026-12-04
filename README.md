@@ -60,16 +60,16 @@
 
 ## Tutorial
 
-### 1. Instalar
+### 1. Instálala 📲
 1. Descarga **[Orbita.apk](https://github.com/duendesk8/orbita-car-launcher/releases/latest/download/Orbita.apk)** en la tablet, o pásalo con una USB.
 2. Ábrelo con el explorador de archivos y toca **Instalar**. Si Android lo pide, permite **Instalar apps desconocidas**.
 
 Necesitas Android **8.0 o superior**; se recomiendan 3 GB de RAM o más.
 
-### 2. Ponerlo como pantalla de inicio
+### 2. Hazla tu pantalla de inicio 🏠
 Toca el botón de **Inicio** de la tablet y elige **Órbita → Siempre**. Si no aparece la pregunta, ve a **Ajustes › Diagnóstico completo › Pantalla de inicio › Hacer principal**.
 
-### 3. Configura tus datos
+### 3. Cuéntale de tu carro ⚙️
 La primera vez se abre **Ajustes**. Después lo abres con el botón del carro, en la barra de abajo.
 - **Tu nombre:** para el saludo al encender el carro.
 - **Placa:** para el pico y placa.
@@ -78,44 +78,48 @@ La primera vez se abre **Ajustes**. Después lo abres con el botón del carro, e
 - **Ver la música que suena:** actívalo para ver la canción y controlarla. Si Android no deja, ve a **Ajustes de Android › Apps › Órbita › ⋮ › Permitir ajustes restringidos**.
 - **Diagnóstico completo:** revisa que todo esté en verde. Cada punto rojo tiene un botón que te lleva al permiso que falta.
 
-### 4. Navegar
+### 4. ¿A dónde vamos? 🗺️
 - Toca la **lupa** y escribe una dirección o un lugar, o di **«llévame a…»**.
 - **Casa y Trabajo:** la primera vez te pide la dirección.
 - Al navegar, el mapa se inclina en 3D, gira con el carro y se abre un poco antes de cada giro. Parqueado queda plano.
 - Mantén presionado **Mapas** en el menú de burbujas para abrir el mapa en pantalla dividida.
 
-### 5. Voz en español latino
-Si la voz suena con acento de España, instala **[SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/)** y descarga una voz **es_MX**. También puedes usar *Servicios de voz de Google* con «Español (Estados Unidos)». Luego elígela en **Ajustes de Android › Texto a voz**.
+### 5. Que te hable como en casa 🗣️
+<p align="center"><img src="docs/presentacion/13-voz.png" alt="Voz latina en tres pasos"></p>
 
-### 6. Pon tu propio carro en 3D
-<img src="docs/captura-generador.png" width="420" align="right" alt="Generador de paquetes">
+¿Las indicaciones suenan con acento de España? La tablet no tiene una voz latina instalada y se arregla una sola vez:
 
-1. Busca tu carro en **[Sketchfab](https://sketchfab.com/search?features=downloadable&type=models&q=car)** con el filtro *Downloadable*. Bájalo en formato **glTF (.zip)** o **GLB** y revisa su licencia.
-2. Ábrelo en el **[generador](https://duendesk8.github.io/orbita-car-launcher/generador/)**:
-   - Elige el color.
-   - En la vista **Atrás** debes ver las luces rojas; si ves el frente, toca **Girar 180°**.
-   - Escribe el autor y la licencia del modelo.
-3. Toca **Crear y descargar paquete** y se descarga `orbita-carro.zip`.
-4. En la tablet ve a **Ajustes › Importar paquete del carro (.zip)** y elígelo.
+| | Qué haces | Dónde |
+|:-:|---|---|
+| **①** | Instala una voz latina gratis: **[SherpaTTS](https://f-droid.org/packages/org.woheller69.ttsengine/)** con la voz *es_MX* (recomendada) o *Servicios de voz de Google* en «Español (Estados Unidos)» | Tienda de apps |
+| **②** | Toca **Voz en español latino**: abre Texto a voz de Android y ahí la eliges como motor | Órbita › Ajustes › Voz |
+| **③** | Toca **Probar la voz de navegación** y escucha: Órbita te confirma **✓ Voz latina** | Órbita › Ajustes › Voz |
 
-Todo se hace en tu navegador: el modelo **no se sube a ningún servidor**. El código del generador está en [`docs/generador/`](docs/generador/).
+### 6. Tu propio carro, en la pantalla 🚗
+<p align="center"><img src="docs/presentacion/14-carro-3d.png" alt="Tu carro en 3D en cuatro pasos"></p>
 
-<br clear="right">
+Cambia el carro dibujado por el tuyo, con su color, en tres lugares: la vista de conducción, el inicio y la flecha del mapa.
 
-### 7. Asistente con IA (opcional)
+> **🔍 Sketchfab** → **🛠️ [Taller 3D](https://duendesk8.github.io/orbita-car-launcher/generador/)** → **📦 orbita-carro.zip** → **📲 Ajustes › Tu carro › Importar paquete del carro (.zip)**
+
+- **El modelo:** busca tu carro con el filtro *Descargable* y bájalo en glTF (.zip) o GLB. Mira la licencia: casi siempre hay que nombrar al autor; escríbelo en el Taller y queda guardado en el paquete.
+- **En el Taller:** elige el color. En la vista **Conducción** deben verse las luces de atrás; si ves el frente, toca **Girar 180°**.
+- **Privado:** el Taller funciona en el navegador del computador o del celular, y tu modelo nunca sale de tu equipo. Su código está en [`docs/generador/`](docs/generador/).
+
+### 7. Conversa con tu carro 🎙️ (opcional)
 1. Entra a **[aistudio.google.com](https://aistudio.google.com/apikey)** con tu cuenta de Google y toca **Create API key**. Es gratis.
 2. En Órbita ve a **Ajustes › Asistente de voz › Clave de API** y pégala.
 3. Deja presionado el **micrófono** de la barra y pregunta, por ejemplo, «¿cuánto gasté en gasolina este mes?» o «¿cuánto me falta para el aceite?».
 
 Sin clave, los comandos del carro funcionan igual y sin internet.
 
-### 8. Volver al launcher de fábrica
+### 8. Si quieres volver atrás ↩️
 Ve a **Ajustes de Android › Apps › Apps predeterminadas › App de inicio** y elige el launcher original. También puedes desinstalar Órbita.
 
-### Actualizaciones
+### Siempre al día ⬆️
 Vienen activadas de fábrica: cada 12 horas, con Wi-Fi, Órbita revisa este repositorio. Si hay versión nueva, la descarga y verifica que esté firmada con la misma llave. Luego te pregunta **Instalar** cuando estás parqueado. Nada se instala solo.
 
-### En tu país
+### Pico y placa en tu ciudad 🛣️
 - **Colombia:** pico y placa de Bogotá, Medellín y Valle de Aburrá, Cali, Bucaramanga, Cartagena y Manizales. Búsqueda de direcciones tipo *Calle 43 # 52-10*. En otras ciudades, como Rionegro, marcas tus días en modo manual.
 - **Ecuador:** pico y placa de Quito.
 - **Otros países:** mapas, rutas, velocidad, música y OBD funcionan igual. Donde no hay reglas cargadas, la restricción por placa se configura en modo manual.
